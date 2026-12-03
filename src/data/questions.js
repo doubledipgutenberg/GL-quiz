@@ -753,6 +753,7 @@ import { getVocabularyQuestionsSA4 } from './vocabListSA4';
 import questionsFR6 from './fr6/questions';
 import { fr6VocabCards, fr6NewVocabCards, fr6LatestBatch, fr6AllCards } from './fr6/cards';
 import questionsEN6 from './en6/questions';
+import questionsEN6U2 from './en6/questionsU2';
 import { EN6_LISTENING, EN6_LISTENING_QUESTIONS } from './en6/listening';
 import { FR6_LISTENING, FR6_LISTENING_QUESTIONS } from './fr6/listening';
 import { en6VocabCards, en6NewVocabCards, en6LatestBatch, en6AllCards } from './en6/cards';
@@ -792,10 +793,11 @@ export const EXAMS = {
   'en6-u2': {
     id: 'en6-u2',
     course: 'en-6',
-    // Bisher nur Vokabeln (2026-11-26); ohne eigene Fragen bietet die Startseite kein „Normales Quiz“ an.
-    label: 'Unit 2',
-    units: 'S. 205–207 („drum“ bis „stage“, mit Kasten „Music“)',
-    subtitle: 'Englisch Unit 2',
+    // Vokabeln seit 2026-11-26; Grammatik-Quiz für die Ex seit 2026-12-03 (Steigerung, Relativpronomen).
+    // Nur Ex-Stoff (Wunsch des Nutzers): Wortschatz „drum“ bis „object“, Quiz nur die zwei Grammatik-Themen.
+    label: 'Unit 2 – Ex',
+    units: 'S. 205–209 („drum“ bis „object“) · Steigerung der Adjektive · Relativpronomen',
+    subtitle: 'Englisch Unit 2 – Vorbereitung auf die Ex',
   },
   'fr6-u1': {
     id: 'fr6-u1',
@@ -828,6 +830,7 @@ const allQuestions = [
   ...questionsSA4.map((q) => ({ ...q, exam: 'sa4' })),
   ...questionsFR6,
   ...questionsEN6,
+  ...questionsEN6U2,
   // Hörverstehen: gehören zur Schulaufgabe, laufen aber nur mit ihrem Hörtext (nicht im normalen Quiz).
   ...EN6_LISTENING_QUESTIONS,
   ...FR6_LISTENING_QUESTIONS,
@@ -874,7 +877,7 @@ const LISTENING_TASKS = [...EN6_LISTENING, ...FR6_LISTENING];
 export const listeningTasksFor = (exam) => LISTENING_TASKS.filter((t) => t.exam === exam && !t.retired);
 export const listeningTaskById = (id) => LISTENING_TASKS.find((t) => t.id === id) || null;
 
-/** Hat die Schulaufgabe Fragen fürs normale Quiz? (Unit 2 in Englisch hat bisher nur Vokabeln.) */
+/** Hat die Schulaufgabe Fragen fürs normale Quiz? (Sonst bietet die Startseite kein „Normales Quiz“ an.) */
 export const hasQuizQuestions = (exam) => allQuestions.some((q) => q.exam === exam && !q.listening);
 
 export default allQuestions;

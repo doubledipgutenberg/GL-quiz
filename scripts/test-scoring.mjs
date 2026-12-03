@@ -129,6 +129,21 @@ const CASES = [
   [cards.en6_cajon_en, 'cajon', true, 'cajón: Akzent darf fehlen (alt)'],
   [cards.en6_spanish_de, 'Spanisch', false, 'Spanish: spanisch/Spanisch ist eine Bedeutung, zwei nötig'],
   [cards.en6_spanish_de, 'Spanisch, Spanier', true, 'Spanish: zwei Bedeutungen'],
+
+  // Englisch Unit 2, Ex-Vorbereitung (2026-12-03)
+  [cards.en6_to_be_connected_en, 'to be connected', true, '(to/with): Klammer darf fehlen'],
+  [cards.en6_to_be_connected_en, 'be connected with', true, '(to/with): with eingesetzt'],
+  [cards.en6_to_be_connected_en, 'to be connected to', true, '(to/with): to eingesetzt'],
+  [cards.en6_to_be_connected_en, 'with', false, '(to/with): Klammer-Wort allein ist falsch'],
+  [cards.en6_to_be_connected_en, 'to be connected (to/with)', true, '(to/with): Lösung wörtlich abgetippt'],
+  [cards.en6_to_settle_de, 'besiedeln', true, '(be-)siedeln: besiedeln'],
+  [cards.en6_to_settle_de, 'siedeln', true, '(be-)siedeln: siedeln'],
+  [cards.en6_to_keep_away_from_de, 'sich fernhalten von', true, '(sich) fernhalten von: mit sich'],
+  [cards.en6_not_until_en, 'not until', true, 'not … until ohne Auslassungszeichen'],
+  [cards.en6_specialty_en, 'speciality', true, 'specialty (AE): BE-Schreibung'],
+  [cards.en6_to_found_gap, 'found', false, 'to found: Lückentext braucht founded'],
+  [cards.en6_finally_de, 'endlich', false, 'finally: vier Bedeutungen, zwei nötig'],
+  [cards.en6_finally_de, 'endlich, schließlich', true, 'finally: zwei Bedeutungen'],
 ];
 
 let fail = 0;

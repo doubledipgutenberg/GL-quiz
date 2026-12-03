@@ -79,6 +79,15 @@ function canonical(str) {
 function parenVariants(s) {
   if (!s.includes('(')) return [s.trim()];
   const dropped = s.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  // Schrägstrich IN der Klammer = Alternativen für genau diese Stelle (2026-12-03):
+  // "to be connected (to/with)" -> "to be connected", "… to", "… with" – nicht „with“ allein.
+  const alt = s.match(/\(([^)]*\/[^)]*)\)/);
+  if (alt && !/\/-/.test(alt[1])) {
+    const options = alt[1].split('/').map((o) => o.trim()).filter(Boolean);
+    const filled = options.flatMap((o) => parenVariants(s.replace(alt[0], o)));
+    const verbatim = s.replace(alt[0], ` ${options.join(' ')} `).replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim(); // Lösung abgetippt
+    return [...new Set([dropped, ...filled, verbatim])].filter(Boolean);
+  }
   const kept = s.replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
   return [dropped, kept].filter(Boolean);
 }

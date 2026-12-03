@@ -437,8 +437,13 @@ curl -s -o /dev/null -w '%{http_code}' https://<slug>.space.fast/   # muss 403 l
   bf_emma. Fragen nach Grammatik G1–G3 und Practice pool der Unit.
 - Englisch 6, Unit 2 (2026-11-26): Vokabeln von „drum“ bis „stage“ (Buch S. 205–207, Abschrift
   `VOCAB_EN6_U2_review.md`) inkl. Kasten „Music“ (jede Wendung eine Karte), ohne den Grammatik-Kasten „Comparing
-  things“. Eigene Schulaufgabe `en6-u2` („Unit 2“), bisher nur Vokabeln: Ohne Fragen zeigt die Startseite kein
-  „Normales Quiz“ (`hasQuizQuestions`).
+  things“. Eigene Schulaufgabe `en6-u2` („Unit 2“). Ohne Fragen zeigt die Startseite kein „Normales Quiz“
+  (`hasQuizQuestions`).
+- Englisch 6, Unit 2 – Ex-Vorbereitung (2026-12-03): zweiter Batch von „to mention“ bis „object“ (S. 207–209,
+  Station 2, Kasten „History“ nur mit Verben ohne eigene Karte, Skills, Unit task, Story). Grammatik-Quiz
+  `src/data/en6/questionsU2.js` (47 Fragen) nach den Hefteinträgen „The comparison of adjectives“ und „Relative
+  pronouns“; die Heft-Übung S. 28/9 nur als Muster. Antwort-Check: Schrägstrich in einer Klammer („(to/with)“)
+  = Alternativen für genau diese Stelle, das Klammerwort allein zählt nicht.
 - Hör-Karten: erst das Wort, dann ein kurzer Beispielsatz (nur bei Hör-Karten).
 - Wortschatz hat vier Kartenarten: übersetzen, in der Fremdsprache schreiben, Lückentext, nach Gehör schreiben.
 - Wortschatz-Auswahl (Klasse 6): „Alle Vokabeln“ (Durchgang in Runden à 50), „Nur neue Vokabeln“ und seit

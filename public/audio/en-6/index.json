@@ -227,6 +227,54 @@
     "variant": "Glottisschlag",
     "onset": 2.54
   },
+  "en6_attractive": {
+    "file": "en6_attractive.m4a",
+    "text": "attractive",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "e4da8d11d8d1cbe8",
+    "variant": "Tempo +0,1",
+    "onset": 1.36
+  },
+  "en6_attractive_ex": {
+    "file": "en6_attractive_ex.m4a",
+    "text": "The old town has lots of attractive buildings.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "53964dbe763af976",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_audience": {
+    "file": "en6_audience.m4a",
+    "text": "audience",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "c476d8ba2165f47a",
+    "variant": "Tempo +0,05",
+    "onset": 1.52
+  },
+  "en6_audience_ex": {
+    "file": "en6_audience_ex.m4a",
+    "text": "The audience clapped and cheered after the show.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "a0d2c5bb05e69f78",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_barrel": {
     "file": "en6_barrel.m4a",
     "text": "barrel",
@@ -493,6 +541,78 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_chili": {
+    "file": "en6_chili.m4a",
+    "text": "chili",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "c453cefef4b2a928",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_chili_ex": {
+    "file": "en6_chili_ex.m4a",
+    "text": "Careful – there's a lot of chili in this sauce!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "a2b61bfdb4b462cc",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_class": {
+    "file": "en6_class.m4a",
+    "text": "class",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "2a76d0d604173d1b",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_class_ex": {
+    "file": "en6_class_ex.m4a",
+    "text": "Please don't use your phone in class.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "3dcc10f957f58e29",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_clearly": {
+    "file": "en6_clearly.m4a",
+    "text": "clearly",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "2a6b2cf434cd4e57",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_clearly_ex": {
+    "file": "en6_clearly_ex.m4a",
+    "text": "Please speak clearly – I can't understand you.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "41fa8d26ea9d4c71",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_clever": {
     "file": "en6_clever.m4a",
     "text": "clever",
@@ -610,6 +730,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "e96e845beb96a75c",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_contact": {
+    "file": "en6_contact.m4a",
+    "text": "contact",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "af730d60aaebcb43",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_contact_ex": {
+    "file": "en6_contact_ex.m4a",
+    "text": "Do you still have contact with your friends from Berlin?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "227455adedde6c3b",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -949,6 +1093,30 @@
     "variant": "Glottisschlag",
     "onset": 2.62
   },
+  "en6_europe": {
+    "file": "en6_europe.m4a",
+    "text": "Europe",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "d4040dc0897cbbab",
+    "variant": "Standard",
+    "onset": 2.7
+  },
+  "en6_europe_ex": {
+    "file": "en6_europe_ex.m4a",
+    "text": "France and Italy are in Europe.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "a26d52b34df23014",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_event": {
     "file": "en6_event.m4a",
     "text": "event",
@@ -1066,6 +1234,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "83fdfd940bd65a09",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_fantastic": {
+    "file": "en6_fantastic.m4a",
+    "text": "fantastic",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "7746a4b825c872bc",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_fantastic_ex": {
+    "file": "en6_fantastic_ex.m4a",
+    "text": "The fireworks were fantastic!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "9ddeb9af0a2b0934",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -1189,6 +1381,30 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_finally": {
+    "file": "en6_finally.m4a",
+    "text": "finally",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "e30a30b3a9c4d123",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_finally_ex": {
+    "file": "en6_finally_ex.m4a",
+    "text": "After three hours in the car, we finally arrived at the beach.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "64a4c262a6463ecd",
+    "variant": "Glottisschlag",
+    "onset": 2.21
+  },
   "en6_finished": {
     "file": "en6_finished.m4a",
     "text": "finished",
@@ -1261,6 +1477,54 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_foam": {
+    "file": "en6_foam.m4a",
+    "text": "foam",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "40a5d73abec78a11",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_foam_ex": {
+    "file": "en6_foam_ex.m4a",
+    "text": "There's lots of white foam on my hot chocolate.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "7fe2fc8ba9a5b2ef",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_foreign_language": {
+    "file": "en6_foreign_language.m4a",
+    "text": "foreign language",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "aef9ef445729f4b0",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_foreign_language_ex": {
+    "file": "en6_foreign_language_ex.m4a",
+    "text": "French is my second foreign language.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "500aee50f63ae165",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_hair": {
     "file": "en6_hair.m4a",
     "text": "hair",
@@ -1282,6 +1546,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "09d8b11a348f3dbb",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_hearing": {
+    "file": "en6_hearing.m4a",
+    "text": "hearing",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "a1627313b492f540",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_hearing_ex": {
+    "file": "en6_hearing_ex.m4a",
+    "text": "Grandpa's hearing isn't very good anymore.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "f996555e1e1b489c",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -1405,6 +1693,30 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_hunting": {
+    "file": "en6_hunting.m4a",
+    "text": "hunting",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "c1fa46a5495ddcaa",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_hunting_ex": {
+    "file": "en6_hunting_ex.m4a",
+    "text": "Lions do most of their hunting at night.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "467538c694272310",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_i_mean": {
     "file": "en6_i_mean.m4a",
     "text": "I mean",
@@ -1474,6 +1786,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "dcf413950229eb82",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_immigrant": {
+    "file": "en6_immigrant.m4a",
+    "text": "immigrant",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "d1726c398f25d7ca",
+    "variant": "Punkt am Ende",
+    "onset": 3.38
+  },
+  "en6_immigrant_ex": {
+    "file": "en6_immigrant_ex.m4a",
+    "text": "My grandma came to Germany as a young immigrant from Italy.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "38372f26114fedbd",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -1594,6 +1930,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "67dc10fbc638115f",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_juggling": {
+    "file": "en6_juggling.m4a",
+    "text": "juggling",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "4d57effb53f06f81",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_juggling_ex": {
+    "file": "en6_juggling_ex.m4a",
+    "text": "Juggling with three balls is really hard.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "3c74c55c9f44c412",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -2079,6 +2439,54 @@
     "variant": "Tempo +0,05",
     "onset": 1.74
   },
+  "en6_not_until": {
+    "file": "en6_not_until.m4a",
+    "text": "not until",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "ae6e5fc52db84c34",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_not_until_ex": {
+    "file": "en6_not_until_ex.m4a",
+    "text": "We won't start dinner until Grandma is here.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "de278647bd9c3f35",
+    "variant": "Tempo +0,05",
+    "onset": 1.61
+  },
+  "en6_object": {
+    "file": "en6_object.m4a",
+    "text": "object",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "3c1159ce66e6286f",
+    "variant": "Glottisschlag",
+    "onset": 1.08
+  },
+  "en6_object_ex": {
+    "file": "en6_object_ex.m4a",
+    "text": "There's a strange object in the sky!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "2980f08e3dd9e4cb",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_ocean": {
     "file": "en6_ocean.m4a",
     "text": "ocean",
@@ -2100,6 +2508,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "e91387ec51b599ea",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_on_time": {
+    "file": "en6_on_time.m4a",
+    "text": "on time",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "8ac80ae346a2d58e",
+    "variant": "Punkt am Ende",
+    "onset": 2.81
+  },
+  "en6_on_time_ex": {
+    "file": "en6_on_time_ex.m4a",
+    "text": "For once, the bus was on time!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "fe35dc838e7e9862",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -2342,6 +2774,30 @@
     "hash": "e48fcb15087451f6",
     "variant": "Standard",
     "onset": 4.1
+  },
+  "en6_personal": {
+    "file": "en6_personal.m4a",
+    "text": "personal",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "3c7fcc98390ddc36",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_personal_ex": {
+    "file": "en6_personal_ex.m4a",
+    "text": "Sorry, I can't tell you – it's personal.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "941b1ce8f5b8d4e5",
+    "variant": "Standard",
+    "onset": 0.0
   },
   "en6_pet": {
     "file": "en6_pet.m4a",
@@ -2751,6 +3207,54 @@
     "variant": "Tempo +0,05",
     "onset": 1.34
   },
+  "en6_rule": {
+    "file": "en6_rule.m4a",
+    "text": "rule",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "065b40437888b271",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_rule_ex": {
+    "file": "en6_rule_ex.m4a",
+    "text": "The country was under British rule for almost 200 years.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "f94123ff5befacd2",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_runaway": {
+    "file": "en6_runaway.m4a",
+    "text": "runaway",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "e77c7c8152dd8009",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_runaway_ex": {
+    "file": "en6_runaway_ex.m4a",
+    "text": "The police found the young runaway at the train station.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "6b72dcc0ee310713",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_search": {
     "file": "en6_search.m4a",
     "text": "search",
@@ -2798,6 +3302,54 @@
     "hash": "66e5a49d5c7004d3",
     "variant": "Punkt am Ende",
     "onset": 0.57
+  },
+  "en6_sense": {
+    "file": "en6_sense.m4a",
+    "text": "sense",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "8bd789c85fbf079d",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_sense_ex": {
+    "file": "en6_sense_ex.m4a",
+    "text": "Dogs have a very good sense of smell.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "ac04740a9d323df1",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_several": {
+    "file": "en6_several.m4a",
+    "text": "several",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "5ae17c81b7a909d2",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_several_ex": {
+    "file": "en6_several_ex.m4a",
+    "text": "I've seen that film several times.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "713cb55f8cea2517",
+    "variant": "Glottisschlag",
+    "onset": 2.39
   },
   "en6_shocked": {
     "file": "en6_shocked.m4a",
@@ -2967,6 +3519,30 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_specialty": {
+    "file": "en6_specialty.m4a",
+    "text": "specialty",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "8dd354ef27ade128",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_specialty_ex": {
+    "file": "en6_specialty_ex.m4a",
+    "text": "Pancakes are my dad's specialty.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "1ff175dee17ab3c5",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_stage": {
     "file": "en6_stage.m4a",
     "text": "stage",
@@ -3062,6 +3638,78 @@
     "hash": "34edf06ad0211855",
     "variant": "Tempo +0,05",
     "onset": 1.04
+  },
+  "en6_sun": {
+    "file": "en6_sun.m4a",
+    "text": "sun",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "2534fd4e512064dd",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_sun_ex": {
+    "file": "en6_sun_ex.m4a",
+    "text": "The sun is shining – let's go to the beach!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "ca47031e598c7e5c",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_talk": {
+    "file": "en6_talk.m4a",
+    "text": "talk",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "408d2decb79f216f",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_talk_ex": {
+    "file": "en6_talk_ex.m4a",
+    "text": "Mia gave a talk about her trip to Japan.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "b43bd8cccc6df98b",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_taste": {
+    "file": "en6_taste.m4a",
+    "text": "taste",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "8d5b87503323ee2a",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_taste_ex": {
+    "file": "en6_taste_ex.m4a",
+    "text": "This soup has a strange taste.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "89073129ad69ef8d",
+    "variant": "Standard",
+    "onset": 0.0
   },
   "en6_ten_thousand": {
     "file": "en6_ten_thousand.m4a",
@@ -3159,6 +3807,54 @@
     "variant": "Punkt am Ende",
     "onset": 0.84
   },
+  "en6_to_be_born": {
+    "file": "en6_to_be_born.m4a",
+    "text": "to be born",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "e0abafe0b6adc558",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_be_born_ex": {
+    "file": "en6_to_be_born_ex.m4a",
+    "text": "My little brother was born in May.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "e53b25aa9693e309",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_be_connected": {
+    "file": "en6_to_be_connected.m4a",
+    "text": "to be connected",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "17847ce0b73353f1",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_be_connected_ex": {
+    "file": "en6_to_be_connected_ex.m4a",
+    "text": "The two stories are connected – the same girl is in both.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "53fc67b8cd5ebb62",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_be_interested": {
     "file": "en6_to_be_interested.m4a",
     "text": "to be interested in",
@@ -3207,6 +3903,54 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_to_belong": {
+    "file": "en6_to_belong.m4a",
+    "text": "to belong",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "96f11ba5633c420e",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_belong_ex": {
+    "file": "en6_to_belong_ex.m4a",
+    "text": "Who does this jacket belong to?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "b131dc76c7fe1df9",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_build": {
+    "file": "en6_to_build.m4a",
+    "text": "to build",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "7d28affefba029d1",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_build_ex": {
+    "file": "en6_to_build_ex.m4a",
+    "text": "Let's build a sandcastle!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "ca8d0b06522ebd49",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_calm_down": {
     "file": "en6_to_calm_down.m4a",
     "text": "to calm down",
@@ -3231,6 +3975,78 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_to_colonize": {
+    "file": "en6_to_colonize.m4a",
+    "text": "to colonize",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "e2c34395fd1e37b7",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_colonize_ex": {
+    "file": "en6_to_colonize_ex.m4a",
+    "text": "The Spanish wanted to colonize large parts of America.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "a8ce7c26ccfbd001",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_conquer": {
+    "file": "en6_to_conquer.m4a",
+    "text": "to conquer",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "787a9c2b8f8534d4",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_conquer_ex": {
+    "file": "en6_to_conquer_ex.m4a",
+    "text": "The Romans wanted to conquer many countries.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "db68752d97782012",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_cook": {
+    "file": "en6_to_cook.m4a",
+    "text": "to cook",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "91d4c21f3760ab54",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_cook_ex": {
+    "file": "en6_to_cook_ex.m4a",
+    "text": "Can you cook spaghetti?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "b4498ab739b02c63",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_dance_to_a_rhythm": {
     "file": "en6_to_dance_to_a_rhythm.m4a",
     "text": "to dance to a rhythm",
@@ -3252,6 +4068,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "56eb290e9b73e2fb",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_emigrate": {
+    "file": "en6_to_emigrate.m4a",
+    "text": "to emigrate",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "aa5b6f3879ab8dfa",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_emigrate_ex": {
+    "file": "en6_to_emigrate_ex.m4a",
+    "text": "My uncle wants to emigrate to Canada.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "eef663e419c31628",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -3302,6 +4142,30 @@
     "hash": "9f3eaa238396a644",
     "variant": "Glottisschlag",
     "onset": 2.72
+  },
+  "en6_to_exist": {
+    "file": "en6_to_exist.m4a",
+    "text": "to exist",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "9b44872e591cd62d",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_exist_ex": {
+    "file": "en6_to_exist_ex.m4a",
+    "text": "Do you think dragons really exist?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "4afda0aed4cdf7bf",
+    "variant": "Standard",
+    "onset": 0.0
   },
   "en6_to_fall_off": {
     "file": "en6_to_fall_off.m4a",
@@ -3372,6 +4236,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "08d09ae249d0cbc3",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_found": {
+    "file": "en6_to_found.m4a",
+    "text": "to found",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "553c1f459c4c8076",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_found_ex": {
+    "file": "en6_to_found_ex.m4a",
+    "text": "My grandpa founded our football club fifty years ago.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "e529c2eb7cf1fcb3",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -3567,6 +4455,30 @@
     "variant": "Tempo +0,1",
     "onset": 4.11
   },
+  "en6_to_immigrate": {
+    "file": "en6_to_immigrate.m4a",
+    "text": "to immigrate",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "d1c62a8c0622e4b3",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_immigrate_ex": {
+    "file": "en6_to_immigrate_ex.m4a",
+    "text": "Many Irish families immigrated to the USA a long time ago.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "5fe27e5b61d5feb8",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_join": {
     "file": "en6_to_join.m4a",
     "text": "to join",
@@ -3590,6 +4502,78 @@
     "hash": "184bdd1189dcfbed",
     "variant": "Standard",
     "onset": 0.0
+  },
+  "en6_to_keep": {
+    "file": "en6_to_keep.m4a",
+    "text": "to keep",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "a7228f642d1885d2",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_keep_away_from": {
+    "file": "en6_to_keep_away_from.m4a",
+    "text": "to keep away from",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "353c9f7a2879026b",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_keep_away_from_ex": {
+    "file": "en6_to_keep_away_from_ex.m4a",
+    "text": "Keep away from the fire!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "10a1cb90a3497fe2",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_keep_ex": {
+    "file": "en6_to_keep_ex.m4a",
+    "text": "You can keep the book – it’s a present.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "b2a566acfce306cd",
+    "variant": "Standard",
+    "onset": 1.52
+  },
+  "en6_to_land": {
+    "file": "en6_to_land.m4a",
+    "text": "to land",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "71a9fbd5f29e438b",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_land_ex": {
+    "file": "en6_to_land_ex.m4a",
+    "text": "Our plane will land in New York at six o’clock.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "d3c026e742cc8492",
+    "variant": "Glottisschlag",
+    "onset": 2.69
   },
   "en6_to_leave": {
     "file": "en6_to_leave.m4a",
@@ -3660,6 +4644,54 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "6350b6bacb16e951",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_melt": {
+    "file": "en6_to_melt.m4a",
+    "text": "to melt",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "c390da4a6bc1d0ca",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_melt_ex": {
+    "file": "en6_to_melt_ex.m4a",
+    "text": "Eat your ice cream quickly, or it will melt!",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "76c9a16c355577d9",
+    "variant": "Glottisschlag",
+    "onset": 2.91
+  },
+  "en6_to_mention": {
+    "file": "en6_to_mention.m4a",
+    "text": "to mention",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "2d21daef643ade30",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_mention_ex": {
+    "file": "en6_to_mention_ex.m4a",
+    "text": "Did Lisa mention the party?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "1b10ee3b61690c80",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -3928,6 +4960,54 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_to_rule": {
+    "file": "en6_to_rule.m4a",
+    "text": "to rule",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "d7ee90f65cd38009",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_rule_ex": {
+    "file": "en6_to_rule_ex.m4a",
+    "text": "The queen ruled the country for 70 years.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "7a43fb42364e26f0",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_settle": {
+    "file": "en6_to_settle.m4a",
+    "text": "to settle",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "6b17f9c6c3d934a2",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_settle_ex": {
+    "file": "en6_to_settle_ex.m4a",
+    "text": "The first farmers settled near the river.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "911e5fde6d99b2ed",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_share": {
     "file": "en6_to_share.m4a",
     "text": "to share",
@@ -3973,6 +5053,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "8f4b279c5ddbd81b",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_take_a_look_at": {
+    "file": "en6_to_take_a_look_at.m4a",
+    "text": "to take a look at",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "c9916739926010be",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_take_a_look_at_ex": {
+    "file": "en6_to_take_a_look_at_ex.m4a",
+    "text": "Can you take a look at my homework?",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "b14b7e9975792db6",
     "variant": "Standard",
     "onset": 0.0
   },
@@ -4120,6 +5224,30 @@
     "variant": "Standard",
     "onset": 4.32
   },
+  "en6_to_uncover": {
+    "file": "en6_to_uncover.m4a",
+    "text": "to uncover",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "9e7f19da97abe8cf",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_to_uncover_ex": {
+    "file": "en6_to_uncover_ex.m4a",
+    "text": "The scientists uncovered an old Roman road.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "3ed345a7dfeec507",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_to_welcome": {
     "file": "en6_to_welcome.m4a",
     "text": "to welcome",
@@ -4168,6 +5296,30 @@
     "variant": "Standard",
     "onset": 0.0
   },
+  "en6_topic": {
+    "file": "en6_topic.m4a",
+    "text": "topic",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "eda2d4d9087a5d6a",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_topic_ex": {
+    "file": "en6_topic_ex.m4a",
+    "text": "The topic of my presentation is sharks.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "41ea3a1472fcfc47",
+    "variant": "Standard",
+    "onset": 0.0
+  },
   "en6_traffic_jam": {
     "file": "en6_traffic_jam.m4a",
     "text": "traffic jam",
@@ -4213,6 +5365,30 @@
     "lead": 0.3,
     "tail": 0.2,
     "hash": "536005c094116516",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_treasure": {
+    "file": "en6_treasure.m4a",
+    "text": "treasure",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.8,
+    "lead": 0.8,
+    "tail": 0.3,
+    "hash": "5cd588b24bf1a549",
+    "variant": "Standard",
+    "onset": 0.0
+  },
+  "en6_treasure_ex": {
+    "file": "en6_treasure_ex.m4a",
+    "text": "The pirates hid their treasure on a small island.",
+    "lang": "en-gb",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "lead": 0.3,
+    "tail": 0.2,
+    "hash": "cce71121977f5f66",
     "variant": "Standard",
     "onset": 0.0
   },
