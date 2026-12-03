@@ -1,5 +1,5 @@
 // Englisch Klasse 6 – Vokabeln (Band 2 des Englisch-Lehrwerks; der Name steht nirgends im Repo).
-// Quelle: Vokabelteil des Buchs (Unit 1: S. 195–201, Unit 2: S. 205–207) + Vokabelheft der Kinder
+// Quelle: Vokabelteil des Buchs (Unit 1: S. 195–201, Unit 2: S. 205–209) + Vokabelheft der Kinder
 // (siehe VOCAB_EN6_U1_review.md und VOCAB_EN6_U2_review.md).
 // Diese Datei hat KEINE Importe, damit scripts/export-audio-manifest.mjs sie direkt mit Node lesen kann.
 //
@@ -321,6 +321,92 @@ const BATCHES = [
           { en: 'high school', de: 'High School (weiterführende Schule in den USA); Oberstufe', altDe: ['weiterführende Schule in den USA'], ex: 'My cousin in Texas goes to [high school].', tip: "She's 16, and she's in 11th grade." },
           { en: 'style', de: 'Stil', ex: 'I really like your [style]! Where did you get that jacket?', tip: 'Your clothes always look cool and different.' },
           { en: 'stage', de: 'Bühne', ex: 'The band is playing on a big [stage] in the park.', tip: 'Everybody can see them, because they are higher than the people.' },
+        ],
+      },
+    ],
+  },
+  {
+    // Unit 2, Buch S. 207–209 (Fotos vom 26.11. und 03.12.): Vorbereitung auf die Ex – ab „to mention“ (Station 2,
+    // direkt nach „stage“) bis einschließlich „object“ (Wunsch des Nutzers). Kasten „History“ (S. 208): nur die
+    // Verben, die noch keine Karte haben (to colonise = AE-Karte to colonize, to found / to immigrate stehen schon
+    // in Station 2). Abschrift: VOCAB_EN6_U2_review.md.
+    exam: 'en6-u2',
+    added: '2026-12-03',
+    sections: [
+      {
+        section: 'Unit 2 – Station 2: The people who made Florida (S. 207–208)',
+        items: [
+          { en: 'to mention', de: 'erwähnen', ex: 'Did Lisa [mention] the party?', tip: 'We talked for an hour, but she never said a word about Saturday.' },
+          { en: 'to colonize (AE)', de: 'kolonisieren; besiedeln', alt: ['to colonise'], ex: 'The Spanish wanted to [colonize] large parts of America.', tip: 'Their ships brought soldiers and farmers, and they took the land for their king.' },
+          { en: 'foam', de: 'Schaum; Gischt', ex: "There's lots of white [foam] on my hot chocolate.", tip: "It's soft and light, like a little cloud on top of the cup." },
+          { en: 'sun', de: 'Sonne', ex: "The [sun] is shining – let's go to the beach!", tip: 'Blue sky, no clouds and 30 degrees.' },
+          { en: 'to melt', de: 'schmelzen', ex: 'Eat your ice cream quickly, or it will [melt]!', tip: "It's a very hot day, and it's already dripping on your hand." },
+          { en: 'rule', de: 'Herrschaft', ex: 'The country was under British [rule] for almost 200 years.', tip: 'The people there had to do what London wanted.' },
+          { en: 'not … until', de: 'nicht bevor; erst wenn', alt: ['not until'], say: 'not until', ex: "We won't start dinner [until] Grandma is here.", tip: 'The table is ready, but one chair is still empty.' },
+          { en: 'to build', de: 'bauen', ex: "Let's [build] a sandcastle!", tip: "We've got a bucket, a spade and lots of sand." },
+          { en: 'runaway', de: 'Ausreißer/-in; Entlaufene/-r', ex: 'The police found the young [runaway] at the train station.', tip: 'He left home without telling his parents and wanted to go to London.' },
+          { en: 'to found', de: 'gründen', ex: 'My grandpa [founded] our football club fifty years ago.', tip: 'Before that, the boys in our village had no team to play in.' },
+          { en: 'to be born', de: 'geboren werden', ex: 'My little brother [was born] in May.', tip: 'His birthday party is always in the garden because the weather is nice then.' },
+          { en: 'immigrant', de: 'Immigrant/-in; Einwanderer/Einwanderin', ex: 'My grandma came to Germany as a young [immigrant] from Italy.', tip: 'She left her home country when she was 20 and started a new life here.' },
+          { en: 'to immigrate', de: 'einwandern', ex: 'Many Irish families [immigrated] to the USA a long time ago.', tip: 'They left their green island on big ships and started a new life in New York.' },
+          { en: 'attractive', de: 'attraktiv', ex: 'The old town has lots of [attractive] buildings.', tip: 'Tourists love taking photos of them.' },
+          { en: 'sense', de: 'Sinn', ex: 'Dogs have a very good [sense] of smell.', tip: 'They can find a sausage in your bag from far away!' },
+          { en: 'hearing', de: 'Hören', ex: "Grandpa's [hearing] isn't very good anymore.", tip: "We always have to speak loudly, or he says 'What?'" },
+          { en: 'taste', de: 'Geschmack', ex: 'This soup has a strange [taste].', tip: 'Hmm … did you put sugar in it instead of salt?' },
+          { en: 'specialty (AE)', de: 'Spezialität; Besonderheit', alt: ['speciality'], ex: "Pancakes are my dad's [specialty].", tip: "He makes them every Sunday, and they're the best in town." },
+          { en: 'chili', de: 'Chili', alt: ['chilli'], ex: "Careful – there's a lot of [chili|chilli] in this sauce!", tip: 'My mouth is on fire – give me some water!' },
+          { en: 'to exist', de: 'existieren; bestehen', ex: 'Do you think dragons really [exist]?', tip: 'In stories they fly and breathe fire, but has anybody ever seen one?' },
+          { en: 'to land', de: 'landen', ex: 'Our plane will [land] in New York at six o’clock.', tip: "Fasten your seatbelts – we're coming down soon!" },
+          { en: 'to cook', de: 'kochen', ex: 'Can you [cook] spaghetti?', tip: 'Water, a pot and some tomato sauce – dinner is ready in 15 minutes.' },
+          { en: 'class', de: 'Unterricht', ex: "Please don't use your phone in [class].", tip: 'The teacher is explaining something important, so put it in your bag.' },
+          { en: 'finally', de: 'schließlich; endlich; zum Schluss; letztlich', ex: 'After three hours in the car, we [finally] arrived at the beach.', tip: "The kids asked 'Are we there yet?' about fifty times." },
+          { en: 'to keep away from', de: '(sich) fernhalten von; meiden', ex: '[Keep away from] the fire!', tip: "It's very hot, and you could burn your fingers." },
+          { en: 'to keep', de: 'halten; behalten; aufbewahren', ex: 'You can [keep] the book – it’s a present.', tip: "I've read it twice, and I think you'll love it too." },
+        ],
+      },
+      {
+        // Kasten „History“ (S. 208) – nur die Verben ohne eigene Karte.
+        section: 'Unit 2 – Kasten: History (S. 208)',
+        items: [
+          { en: 'to conquer', de: 'erobern', ex: 'The Romans wanted to [conquer] many countries.', tip: 'Their soldiers marched far away, and their emperor became more and more powerful.' },
+          // Buch: „(be-)siedeln“ – „besiedeln“ extra, weil die Klammer sonst „be siedeln“ ergibt.
+          { en: 'to settle', de: '(be-)siedeln', altDe: ['besiedeln', 'siedeln'], ex: 'The first farmers [settled] near the river.', tip: 'There was water for their animals and good land for their fields.' },
+          { en: 'to rule', de: 'herrschen; regieren', ex: 'The queen [ruled] the country for 70 years.', tip: 'She sat on the throne for a very long time.' },
+          { en: 'to emigrate', de: 'auswandern', ex: 'My uncle wants to [emigrate] to Canada.', tip: 'He wants to leave Germany for good and live near the lakes and forests over there.' },
+        ],
+      },
+      {
+        section: 'Unit 2 – Skills: How to give a good presentation (S. 208)',
+        items: [
+          { en: 'contact', de: 'Kontakt', ex: 'Do you still have [contact] with your friends from Berlin?', tip: 'We moved two years ago, but we still chat every week.' },
+          { en: 'audience', de: 'Publikum', ex: 'The [audience] clapped and cheered after the show.', tip: 'Hundreds of people in the theatre stood up.' },
+          { en: 'clearly', de: 'klar; deutlich', ex: "Please speak [clearly] – I can't understand you.", tip: "The phone line is bad, and you're talking too fast." },
+          { en: 'on time', de: 'pünktlich', ex: 'For once, the bus was [on time]!', tip: 'Usually we wait for ten minutes, but today it came at 7:45, just like on the timetable.' },
+          { en: 'several', de: 'einige; mehrere; verschiedene', ex: "I've seen that film [several] times.", tip: 'I know every line by heart!' },
+          { en: 'to take a look at', de: 'einen Blick werfen auf', ex: 'Can you [take a look at] my homework?', tip: "I'm not sure all the answers are right." },
+          { en: 'personal', de: 'persönlich', ex: "Sorry, I can't tell you – it's [personal].", tip: "It's in my diary, and nobody can read it!" },
+          { en: 'to be connected (to/with)', de: 'zusammenhängen; in Zusammenhang stehen (mit)', ex: 'The two stories [are connected] – the same girl is in both.', tip: "Read the first one, and you'll understand the second one better." },
+          { en: 'topic', de: 'Thema', alt: ['subject'], ex: 'The [topic] of my presentation is sharks.', tip: "I'll talk for five minutes about these big fish." },
+          { en: 'fantastic', de: 'fantastisch; großartig', ex: 'The fireworks were [fantastic]!', tip: 'Red, green and gold stars all over the sky – wow!' },
+        ],
+      },
+      {
+        section: 'Unit 2 – Unit task: Join our club! (S. 209)',
+        items: [
+          { en: 'talk', de: 'Vortrag; Rede', ex: 'Mia gave a [talk] about her trip to Japan.', tip: 'She showed photos and spoke for ten minutes in front of the class.' },
+          { en: 'juggling', de: 'Jonglieren', ex: '[Juggling] with three balls is really hard.', tip: "Throw, catch, throw, catch – and don't drop anything!" },
+          { en: 'foreign language', de: 'Fremdsprache', ex: 'French is my second [foreign language].', tip: 'My first one is English, of course.' },
+        ],
+      },
+      {
+        section: 'Unit 2 – Story: A perfect day for treasure hunting (S. 209)',
+        items: [
+          { en: 'treasure', de: 'Schatz', ex: 'The pirates hid their [treasure] on a small island.', tip: 'Gold, silver and jewels in a big wooden chest!' },
+          { en: 'hunting', de: 'Jagen; Jagd', ex: 'Lions do most of their [hunting] at night.', tip: 'In the dark, it is easier for them to catch a zebra.' },
+          { en: 'Europe', de: 'Europa', ex: 'France and Italy are in [Europe].', tip: 'Germany is there too, of course!' },
+          { en: 'to uncover', de: 'aufdecken; frei legen', altDe: ['freilegen'], ex: 'The scientists [uncovered] an old Roman road.', tip: 'It was under the ground for 2000 years.' },
+          { en: 'to belong (to)', de: 'gehören (zu)', ex: 'Who does this jacket [belong to]?', tip: 'Somebody left it in the classroom yesterday.' },
+          { en: 'object', de: 'Gegenstand', ex: "There's a strange [object] in the sky!", tip: "It's round and silver, and it's flying very fast. Is it a UFO?" },
         ],
       },
     ],
