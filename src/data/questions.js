@@ -793,10 +793,11 @@ export const EXAMS = {
   'en6-u2': {
     id: 'en6-u2',
     course: 'en-6',
-    // Vokabeln seit 2026-11-26; Grammatik-Quiz für die Ex seit 2026-12-03 (Steigerung, Relativpronomen).
-    // Nur Ex-Stoff (Wunsch des Nutzers): Wortschatz „drum“ bis „object“, Quiz nur die zwei Grammatik-Themen.
+    // Vokabeln seit 2026-11-26; Grammatik-Quiz für die Ex seit 2026-12-03 (Steigerung, Relativpronomen),
+    // Contact clauses seit 2026-12-06 (Hefteintrag 04.12.). Nur Ex-Stoff (Wunsch des Nutzers): Wortschatz „drum“
+    // bis „object“, Quiz nur die Grammatik-Themen der Ex.
     label: 'Unit 2 – Ex',
-    units: 'S. 205–209 („drum“ bis „object“) · Steigerung der Adjektive · Relativpronomen',
+    units: 'S. 205–209 („drum“ bis „object“) · Steigerung der Adjektive · Relativpronomen · Contact clauses',
     subtitle: 'Englisch Unit 2 – Vorbereitung auf die Ex',
   },
   'fr6-u1': {

@@ -444,6 +444,9 @@ curl -s -o /dev/null -w '%{http_code}' https://<slug>.space.fast/   # muss 403 l
   `src/data/en6/questionsU2.js` (47 Fragen) nach den Hefteinträgen „The comparison of adjectives“ und „Relative
   pronouns“; die Heft-Übung S. 28/9 nur als Muster. Antwort-Check: Schrägstrich in einer Klammer („(to/with)“)
   = Alternativen für genau diese Stelle, das Klammerwort allein zählt nicht.
+  Ergänzt 2026-12-06: Thema „Contact clauses“ (21 Fragen, Hefteintrag „Relative and contact clauses“ vom 04.12.):
+  Pronomen + Verb → Subjekt, nötig; Pronomen + Subjekt → Objekt, kann weg. Bei Übersetzungen mit Objekt-Pronomen
+  gelten alle Formen (who/which/that und ohne) – die Varianten erzeugt `forms()` in `questionsU2.js`.
 - Hör-Karten: erst das Wort, dann ein kurzer Beispielsatz (nur bei Hör-Karten).
 - Wortschatz hat vier Kartenarten: übersetzen, in der Fremdsprache schreiben, Lückentext, nach Gehör schreiben.
 - Wortschatz-Auswahl (Klasse 6): „Alle Vokabeln“ (Durchgang in Runden à 50), „Nur neue Vokabeln“ und seit
