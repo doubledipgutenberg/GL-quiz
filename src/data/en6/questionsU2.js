@@ -1,7 +1,8 @@
 // Englisch Klasse 6 – Unit 2, Vorbereitung auf die Ex (Wunsch des Nutzers, 2026-12-03).
-// Grundlage: die Hefteinträge der Kinder „The comparison of adjectives“ (23.11.) und „Relative pronouns“ (30.11.),
-// dazu der Kasten „Comparing things“ im Vokabelteil (S. 206) und die Übung S. 28/9 (03.12.) nur als Muster –
-// alle Sätze selbst formuliert, keine Sätze aus Buch oder Heft übernommen.
+// Grundlage: die Hefteinträge der Kinder „The comparison of adjectives“ (23.11.), „Relative pronouns“ (30.11.) und
+// „Relative and contact clauses“ (04.12., ergänzt 2026-12-06), dazu der Kasten „Comparing things“ im Vokabelteil
+// (S. 206) und die Übung S. 28/9 (03.12.) nur als Muster – alle Sätze selbst formuliert, keine Sätze aus Buch oder
+// Heft übernommen.
 // Hinweis: Kein Komma und kein Semikolon in `correct` von Freitext-Fragen – die trennen dort
 // Alternativen. Weitere richtige Lösungen → alternativeCorrect.
 
@@ -10,6 +11,7 @@ const EXAM = 'en6-u2';
 const T = {
   comp: ['en_comparison', 'Comparison of adjectives'],
   rel: ['en_relative', 'Relative pronouns'],
+  con: ['en_contact', 'Contact clauses'],
 };
 
 const q = (id, [topic, topicLabel], category, rest) => ({
@@ -21,6 +23,11 @@ const q = (id, [topic, topicLabel], category, rest) => ({
   difficulty: 1,
   ...rest,
 });
+
+// Alle Schreibweisen eines Satzes mit Relativsatz: jede Kombination aus Anfang, Pronomen ('' = contact clause) und Rest.
+const forms = (heads, pronouns, tails) =>
+  heads.flatMap((h) => pronouns.flatMap((p) => tails.map((t) => [h, p, t].filter(Boolean).join(' '))));
+const others = (correct, all) => all.filter((a) => a !== correct);
 
 const questionsEN6U2 = [
   // ---------- The comparison of adjectives (Heft 23.11.) ----------
@@ -152,7 +159,7 @@ const questionsEN6U2 = [
   }),
   q('rel-4', T.rel, 'grammar', {
     type: 'multiple_choice', question: 'This is the bike ___ I got for my birthday.', options: ['which', 'who', 'whose'], correct: 'which',
-    hint: 'the bike = Ding', explanation: 'the bike which I got … – which für Dinge',
+    hint: 'the bike = Ding', explanation: 'the bike which I got … – which für Dinge. Hier könnte man which auch weglassen (contact clause): the bike I got …',
   }),
   q('rel-5', T.rel, 'grammar', {
     type: 'multiple_choice', difficulty: 2, question: 'Do you know the boy ___ dog is always barking?', options: ['whose', 'who', 'which'], correct: 'whose',
@@ -237,6 +244,128 @@ const questionsEN6U2 = [
     type: 'translate', difficulty: 3, question: 'Schreib auf Englisch: „Kennst du den Jungen, dessen Schwester in meiner Klasse ist?“',
     correct: 'Do you know the boy whose sister is in my class',
     hint: 'dessen = Besitz', explanation: 'Do you know the boy whose sister is in my class? – whose = dessen/deren',
+  }),
+
+  // ---------- Relative and contact clauses (Heft 04.12.) ----------
+  // Nach dem Relativpronomen kommt ein Verb → Pronomen = Subjekt → nötig.
+  // Nach dem Relativpronomen kommt ein Subjekt → Pronomen = Objekt → kann weg (contact clause).
+  q('con-1', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'Kann man das Relativpronomen weglassen? „The treasure which we found was very old.“',
+    options: ['Ja – nach which kommt das Subjekt „we“.', 'Nein – nach which kommt ein Verb.', 'Nein – which darf man nie weglassen.'],
+    correct: 'Ja – nach which kommt das Subjekt „we“.',
+    hint: 'Welches Wort kommt nach which?', explanation: 'Nach which kommt „we“ (Subjekt) → which ist das Objekt → weglassen: The treasure we found was very old.',
+  }),
+  q('con-2', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'Kann man das Relativpronomen weglassen? „The girl who helped me is in Year 7.“',
+    options: ['Nein – nach who kommt das Verb „helped“.', 'Ja – nach who kommt ein Subjekt.', 'Ja – who kann man immer weglassen.'],
+    correct: 'Nein – nach who kommt das Verb „helped“.',
+    hint: 'Welches Wort kommt nach who?', explanation: 'Nach who kommt ein Verb → who ist das Subjekt des Relativsatzes → you need it.',
+  }),
+  q('con-3', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'In welchem Satz kann man das Relativpronomen weglassen?',
+    options: ['The film that we watched was boring.', 'The film that was on TV was boring.', 'The dog that sleeps in the kitchen is old.'],
+    correct: 'The film that we watched was boring.',
+    hint: 'Suche: Relativpronomen + Subjekt', explanation: 'that we watched: Nach that kommt „we“ → that ist Objekt → The film we watched was boring.',
+  }),
+  q('con-4', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'In welchem Satz darf man das Relativpronomen NICHT weglassen?',
+    options: ['The man who lives next door is a cook.', 'The man who I met at the club is a cook.', 'The cake which my dad baked was great.'],
+    correct: 'The man who lives next door is a cook.',
+    hint: 'Suche: Relativpronomen + Verb', explanation: 'who lives: Nach who kommt ein Verb → who ist Subjekt → you need it.',
+  }),
+  q('con-5', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'Welcher Satz ist richtig?',
+    options: ['The jacket I bought yesterday is too small.', 'The boy plays the guitar is my brother.', 'The bus goes to the zoo is late.'],
+    correct: 'The jacket I bought yesterday is too small.',
+    hint: 'Contact clause nur, wenn danach ein Subjekt kommt', explanation: 'The jacket (which) I bought … – „I“ ist Subjekt, also darf which fehlen. In den anderen Sätzen fehlt who bzw. which vor dem Verb.',
+  }),
+  q('con-6', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: 'Welcher Satz ist richtig?',
+    options: ['The woman who teaches us French is from Paris.', 'The woman teaches us French is from Paris.', 'The woman which teaches us French is from Paris.'],
+    correct: 'The woman who teaches us French is from Paris.',
+    hint: 'Person + Verb danach', explanation: 'who teaches: Nach who kommt ein Verb → who ist Subjekt und muss stehen. which nur für Dinge.',
+  }),
+  q('con-7', T.con, 'grammar', {
+    type: 'multiple_choice', question: 'Was ist eine contact clause?',
+    options: ['Ein Relativsatz ohne Relativpronomen', 'Ein Hauptsatz mit „and“', 'Ein Relativsatz mit whose'],
+    correct: 'Ein Relativsatz ohne Relativpronomen',
+    hint: 'Heft: Contact clause', explanation: 'Eine contact clause ist ein Relativsatz ohne who/which/that – möglich, wenn das Pronomen das Objekt ist.',
+  }),
+  q('con-8', T.con, 'grammar', {
+    type: 'multiple_choice', question: 'Wann braucht man das Relativpronomen?',
+    options: ['Wenn danach ein Verb kommt – es ist das Subjekt des Relativsatzes.', 'Wenn danach ein Subjekt kommt – es ist das Objekt des Relativsatzes.', 'Immer, ohne Ausnahme.'],
+    correct: 'Wenn danach ein Verb kommt – es ist das Subjekt des Relativsatzes.',
+    hint: 'Heft: „You need it.“', explanation: 'Relativpronomen + Verb → Pronomen = Subjekt → you need it.',
+  }),
+  q('con-9', T.con, 'grammar', {
+    type: 'multiple_choice', question: 'Wann kann man das Relativpronomen weglassen?',
+    options: ['Wenn es das Objekt des Relativsatzes ist – danach kommt ein Subjekt.', 'Wenn es das Subjekt des Relativsatzes ist – danach kommt ein Verb.', 'Nur bei whose.'],
+    correct: 'Wenn es das Objekt des Relativsatzes ist – danach kommt ein Subjekt.',
+    hint: 'Heft: „You don’t need it.“', explanation: 'Relativpronomen + Subjekt → Pronomen = Objekt → you don’t need it (contact clause).',
+  }),
+  q('con-10', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: '„The song which they played last was my favourite.“ – Was ist which in diesem Relativsatz?',
+    options: ['Objekt – danach kommt das Subjekt „they“.', 'Subjekt – danach kommt ein Verb.', 'Ein Verb'],
+    correct: 'Objekt – danach kommt das Subjekt „they“.',
+    hint: 'Welches Wort folgt?', explanation: 'which they played: „they“ ist Subjekt → which ist Objekt → The song they played last was my favourite.',
+  }),
+  q('con-11', T.con, 'grammar', {
+    type: 'multiple_choice', difficulty: 2, question: '„The dog which barks all night lives next door.“ – Was ist which in diesem Relativsatz?',
+    options: ['Subjekt – danach kommt das Verb „barks“.', 'Objekt – danach kommt ein Subjekt.', 'Ein Nomen'],
+    correct: 'Subjekt – danach kommt das Verb „barks“.',
+    hint: 'Welches Wort folgt?', explanation: 'which barks: Nach which kommt ein Verb → which ist Subjekt → you need it.',
+  }),
+  q('con-12', T.con, 'grammar', {
+    type: 'translate', difficulty: 2, question: 'Lass das Relativpronomen weg (contact clause): „The pizza that we made was delicious.“',
+    correct: 'The pizza we made was delicious',
+    hint: 'that streichen', explanation: 'The pizza we made was delicious. – Nach that kommt „we“ (Subjekt), also darf that weg.',
+  }),
+  q('con-13', T.con, 'grammar', {
+    type: 'translate', difficulty: 2, question: 'Lass das Relativpronomen weg (contact clause): „The foreign language which I want to learn is Spanish.“',
+    correct: 'The foreign language I want to learn is Spanish',
+    hint: 'which streichen', explanation: 'The foreign language I want to learn is Spanish. – Nach which kommt „I“ (Subjekt).',
+  }),
+  q('con-14', T.con, 'grammar', {
+    type: 'translate', difficulty: 2, question: 'Lass das Relativpronomen weg (contact clause): „Is this the jacket that you lost?“',
+    correct: 'Is this the jacket you lost',
+    hint: 'that streichen', explanation: 'Is this the jacket you lost? – Nach that kommt „you“ (Subjekt).',
+  }),
+  q('con-15', T.con, 'grammar', {
+    type: 'translate', difficulty: 2, question: 'Lass das Relativpronomen weg (contact clause): „The people who we met in Florida were very nice.“',
+    correct: 'The people we met in Florida were very nice',
+    hint: 'who streichen', explanation: 'The people we met in Florida were very nice. – Nach who kommt „we“ (Subjekt).',
+  }),
+  q('con-16', T.con, 'grammar', {
+    type: 'word_order', difficulty: 2, question: 'Bring die Wörter in die richtige Reihenfolge (contact clause):',
+    words: ['is very exciting', 'I', 'The book', 'am reading'], correct: 'The book I am reading is very exciting',
+    hint: 'Nomen + Subjekt + Verb …', explanation: 'The book I am reading is very exciting. – „(which) I am reading“ beschreibt the book.',
+  }),
+  q('con-17', T.con, 'grammar', {
+    type: 'word_order', difficulty: 2, question: 'Bring die Wörter in die richtige Reihenfolge (contact clause):',
+    words: ['was great', 'Mia', 'The presentation', 'gave yesterday'], correct: 'The presentation Mia gave yesterday was great',
+    hint: 'Nomen + Subjekt + Verb …', explanation: 'The presentation Mia gave yesterday was great. – „(which) Mia gave yesterday“ beschreibt the presentation.',
+  }),
+  q('con-18', T.con, 'grammar', {
+    type: 'translate', difficulty: 3, question: 'Schreib auf Englisch: „Das ist der Schatz, den wir gefunden haben.“',
+    correct: 'This is the treasure we found',
+    alternativeCorrect: others('This is the treasure we found', forms(['This is the treasure', 'That is the treasure'], ['', 'which', 'that'], ['we found', 'we have found'])),
+    hint: 'den = Objekt → Pronomen kann weg', explanation: 'This is the treasure (which/that) we found. – Nach dem Pronomen kommt „we“, also geht es auch ohne.',
+  }),
+  q('con-19', T.con, 'grammar', {
+    type: 'translate', difficulty: 3, question: 'Schreib auf Englisch: „Das Mädchen, das wir dort sehen, ist meine Schwester.“',
+    correct: 'The girl we can see there is my sister',
+    alternativeCorrect: others('The girl we can see there is my sister', forms(['The girl'], ['', 'who', 'that'], ['we can see there is my sister', 'we see there is my sister'])),
+    hint: 'das = Objekt → Pronomen kann weg', explanation: 'The girl (who/that) we can see there is my sister. – Nach dem Pronomen kommt „we“.',
+  }),
+  q('con-20', T.con, 'grammar', {
+    type: 'translate', difficulty: 3, question: 'Schreib auf Englisch: „Ich kenne ein Mädchen, das jonglieren kann.“',
+    correct: 'I know a girl who can juggle', alternativeCorrect: ['I know a girl that can juggle'],
+    hint: 'jonglieren = to juggle · Pronomen + Verb?', explanation: 'I know a girl who can juggle. – Nach who kommt ein Verb (can) → who ist Subjekt und muss stehen.',
+  }),
+  q('con-21', T.con, 'grammar', {
+    type: 'translate', difficulty: 2, question: 'Schreib den Satz mit Relativpronomen: „The club I joined meets on Fridays.“',
+    correct: 'The club which I joined meets on Fridays', alternativeCorrect: ['The club that I joined meets on Fridays'],
+    hint: 'the club = Ding', explanation: 'The club which (oder that) I joined meets on Fridays. – which für Dinge; als contact clause darf es fehlen.',
   }),
 ];
 
