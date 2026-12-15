@@ -439,6 +439,9 @@ curl -s -o /dev/null -w '%{http_code}' https://<slug>.space.fast/   # muss 403 l
   `VOCAB_EN6_U2_review.md`) inkl. Kasten „Music“ (jede Wendung eine Karte), ohne den Grammatik-Kasten „Comparing
   things“. Eigene Schulaufgabe `en6-u2` („Unit 2“). Ohne Fragen zeigt die Startseite kein „Normales Quiz“
   (`hasQuizQuestions`).
+- Französisch 6, Unité 3 (2026-12-15): Vokabeln von „préparer“ bis „toujours“ (Buch S. 173–174, Abschrift
+  `VOCAB_FR6_U3_review.md`). Eigene Schulaufgabe `fr6-u3` („Unité 3“), zunächst nur Wortschatz – wie Englisch Unit 2.
+  Beispielsätze ohne englische Wörter (sac à dos, t-shirt, Markennamen): die Stimme liest sie sonst englisch.
 - Englisch 6, Unit 2 – Ex-Vorbereitung (2026-12-03): zweiter Batch von „to mention“ bis „object“ (S. 207–209,
   Station 2, Kasten „History“ nur mit Verben ohne eigene Karte, Skills, Unit task, Story). Grammatik-Quiz
   `src/data/en6/questionsU2.js` (47 Fragen) nach den Hefteinträgen „The comparison of adjectives“ und „Relative

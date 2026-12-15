@@ -808,6 +808,14 @@ export const EXAMS = {
     units: 'Au début + Unité 1 + Unité 2 (bis B7 „ouf“) · Grammatik G1–G6',
     subtitle: 'Französisch – 1. Schulaufgabe am 20.11.',
   },
+  'fr6-u3': {
+    id: 'fr6-u3',
+    course: 'fr-6',
+    // Vokabeln seit 2026-12-15 (wie Englisch Unit 2: eigene Schulaufgabe, zunächst nur Wortschatz).
+    label: 'Unité 3',
+    units: 'S. 173–174 („préparer“ bis „toujours“)',
+    subtitle: 'Französisch Unité 3',
+  },
 };
 
 export const DEFAULT_EXAM = 'sa4';
