@@ -1,6 +1,6 @@
 // Französisch Klasse 6 – Vokabeln (Découvertes 1, Ausgabe Bayern).
-// Quelle: Vokabelteil des Buchs (S. 162–168) + Vokabelheft der Kinder, geprüft vom Nutzer
-// (siehe VOCAB_FR6_U1_review.md). Diese Datei hat KEINE Importe, damit
+// Quelle: Vokabelteil des Buchs (S. 162–174) + Vokabelheft der Kinder, geprüft vom Nutzer
+// (siehe VOCAB_FR6_U1_review.md, ab Unité 3 VOCAB_FR6_U3_review.md). Diese Datei hat KEINE Importe, damit
 // scripts/export-audio-manifest.mjs sie direkt mit Node lesen kann.
 //
 // Jede Lieferung ist ein BATCH mit dem Datum, an dem sie ins Quiz kam (`added`).
@@ -255,6 +255,51 @@ const BATCHES = [
           { fr: "d'accord", de: 'einverstanden; o.k.', altDe: ['okay', 'ok'], ex: "On regarde le rugby ? – [D'accord] !", tip: 'Marie aime le rugby : 👍' },
           { fr: 'alors', de: 'nun; jetzt; dann', ex: '[Alors], Léo, ça va ?', tip: "Léo arrive de l'école. Marie est curieuse : « Et ? »" },
           { fr: 'ouf', de: 'Uff!', say: 'Ouf !', ex: '[Ouf] ! Malabar est là !', tip: 'Léo cherche Malabar, cherche, cherche … et voilà Malabar ! 😮‍💨' },
+        ],
+      },
+    ],
+  },
+  {
+    // Buch S. 173–174 (Fotos vom 15.12.), Umfang laut Nutzer „von préparer bis toujours“ (Unité 3, ab Atelier A3;
+    // S. 174 hat keine neue Atelier-Marke). Nicht als Karte: Pirou (Familienname, Übersetzung gleich), Kasten
+    // „en – à – dans“ (Grammatik, „en Allemagne“ ist eine eigene Karte), Hinweise der rechten Spalte („A demain!“,
+    // „s'il vous plaît“, „un cadeau / des cadeaux“).
+    exam: 'fr6-u3',
+    added: '2026-12-15',
+    sections: [
+      {
+        section: 'Unité 3 – Atelier A3',
+        items: [
+          { fr: 'préparer qc', de: 'etwas vorbereiten', alt: ['préparer'], altDe: ['vorbereiten'], say: 'préparer', ex: "Léo [prépare] le cartable pour l'école.", tip: "Demain, c'est l'école : les livres, les cahiers, la trousse … tout est dedans !" },
+          { fr: 'la France', de: 'Frankreich', ex: 'Marie et Léo habitent en [France].', tip: 'Paris, Nice, Strasbourg … 🇫🇷' },
+          { fr: "l'Allemagne (f.)", de: 'Deutschland', ex: "Marie aime [l'Allemagne] et la France.", tip: 'Munich, Berlin … 🇩🇪' },
+          { fr: 'en Allemagne', de: 'in Deutschland', ex: 'Le frère de Marie travaille [en Allemagne].', tip: "Il habite à Munich, pas en France." },
+          { fr: 'Allô?', de: 'Hallo? (am Telefon)', say: 'Allô ?', ex: '[Allô] ? Marie ? Ça va ?', tip: "Dring, dring ! 📞 C'est Marie !" },
+          { fr: 'un train', de: 'ein Zug', ex: 'Léo cherche [le train] pour Nice.', tip: 'Tchou-tchou ! 🚆' },
+          { fr: 'Munich', de: 'München', ex: 'Le papa de Marie travaille à [Munich].', tip: 'En Allemagne, avec le FC Bayern ⚽' },
+          { fr: 'demain', de: 'morgen', ex: '[Demain], Marie arrive à Paris.', tip: 'Pas maintenant … 🌙 ➡️ ☀️' },
+          { fr: 'ton / ta / tes', de: 'dein / deine', say: 'ton, ta, tes', ex: "Marie, c'est [ta] trousse ?", tip: 'Léo trouve une trousse dans la rue. Elle est à Marie ?' },
+          { fr: 'mon / ma / mes', de: 'mein / meine', say: 'mon, ma, mes', ex: 'Où est [mon] stylo ?', tip: 'Léo cherche le stylo de Léo. Il est dans la trousse ?' },
+          { fr: "C'est dommage.", de: 'Das ist schade.', ex: "Marie est à Nice ? Oh, [c'est dommage] !", tip: "Léo, Marie, le judo … mais Marie n'est pas là. 😕" },
+          { fr: 'inviter qn', de: 'jemanden einladen', alt: ['inviter'], altDe: ['einladen'], say: 'inviter', ex: 'Léo [invite] Marie et Léa.', tip: "C'est l'anniversaire de Léo ! Les copains arrivent à la maison." },
+          { fr: 'allemand', de: 'deutsch', ex: 'Le papa de Léo parle [allemand].', tip: 'Il travaille à Munich, en Allemagne.' },
+          { fr: 'en allemand', de: 'auf Deutsch', ex: 'Le livre de Léo est [en allemand].', tip: 'Guten Tag ! Danke ! Tschüs ! 🇩🇪' },
+          // Das Buch druckt das große A ohne Akzent (wie „A plus!“) – beide Schreibweisen gelten.
+          { fr: 'A bientôt!', de: 'Bis bald.', alt: ['À bientôt!'], say: 'À bientôt !', ex: 'Salut, Marie ! [À bientôt|A bientôt] !', tip: "👋 Au revoir … et demain, Léo et Marie sont à l'école !" },
+          { fr: 'maman (f.)', de: 'Mama; Mutti', ex: '[Maman], où est Malabar ?', tip: 'Léo cherche le chien et parle à une dame de la maison : 👩‍👦' },
+          // „(Schlaf)Zimmer“ zusammengeschrieben ergäbe sonst „Schlaf Zimmer“ → eigene Alternative.
+          { fr: 'une chambre', de: 'ein (Schlaf)Zimmer', altDe: ['ein Schlafzimmer'], ex: 'Filou est dans [la chambre] de Marie.', tip: 'Les affiches de Marie, les livres de Marie … 💤' },
+          { fr: 'une bougie', de: 'eine Kerze', ex: 'Léo cherche [une bougie] pour le gâteau.', tip: "C'est l'anniversaire de Léo : douze ans ! 🎂" },
+          { fr: 'un gâteau / des gâteaux', de: 'ein Kuchen / Kuchen', say: 'un gâteau, des gâteaux', ex: 'Malabar regarde [le gâteau] de Léo.', tip: "C'est l'anniversaire de Léo. Mmm, le chocolat !" },
+          { fr: 'ranger qc', de: 'etwas aufräumen', alt: ['ranger'], altDe: ['aufräumen'], say: 'ranger', ex: 'Léo [range] la chambre.', tip: "Maman : « Léo, ta chambre, c'est une catastrophe ! »" },
+          { fr: "s'il te plaît", de: 'bitte (wenn man jemanden duzt)', ex: "Marie, un stylo, [s'il te plaît] !", tip: 'Léo parle à une copine : 🙏' },
+          { fr: 'maintenant', de: 'jetzt', ex: 'On range la chambre [maintenant] ?', tip: 'Pas demain, Léo ! ⏰' },
+          { fr: 'un jeu / des jeux', de: 'ein Spiel / Spiele', say: 'un jeu, des jeux', ex: 'Voilà [un jeu] pour Léo et Marie !', tip: 'Léo et Marie, une table et des cartes … 🃏' },
+          { fr: 'un jeu vidéo / des jeux vidéo', de: 'ein Computerspiel / Computerspiele', say: 'un jeu vidéo, des jeux vidéo', ex: 'Léo aime [les jeux vidéo].', tip: "Mario, Zelda, Minecraft … sur l'ordi !" },
+          { fr: 'une affaire', de: 'eine Sache; eine Angelegenheit', ex: 'Où sont [les affaires] de Marie ?', tip: 'Le cartable, la trousse, les livres … de Marie.' },
+          { fr: 'comme', de: 'wie', ex: 'Marie aime le judo, [comme] Léo.', tip: 'Léo aime le judo. Et Marie ? Aussi !' },
+          { fr: 'préférer', de: 'vorziehen; lieber mögen', ex: 'Léo aime le rugby, mais il [préfère] le judo.', tip: 'Le rugby : 👍. Le judo : 👍👍👍 !' },
+          { fr: 'toujours', de: 'immer', ex: 'Malabar est [toujours] là !', tip: '☀️ 🌙 ☀️ 🌙 … Malabar est là, avec Léo.' },
         ],
       },
     ],
